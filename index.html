@@ -221,12 +221,16 @@
   .badge-card .num{font-family:'Space Grotesk',sans-serif;font-size:34px;font-weight:700;color:var(--navy);}
   .badge-card .label{font-size:13.5px;color:var(--slate);margin-top:4px;}
   .badge-row{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:24px;}
+  .badge-card-compact{padding:12px;}
+  .badge-card-compact .num{font-size:17px;}
+  .badge-card-compact .label{font-size:12px;}
   .skill-tags{display:flex;flex-wrap:wrap;gap:10px;}
   .skill-tag{
     font-family:'IBM Plex Mono',monospace;font-size:12.5px;
     padding:7px 12px;border-radius:6px;background:var(--white);
     border:1px solid var(--border);color:var(--navy);
   }
+  .skill-tag-lg{font-size:15.5px;padding:10px 16px;font-weight:500;}
   .about-text p{color:var(--slate);margin-bottom:16px;font-size:16px;}
   .about-text strong{color:var(--text);}
 
@@ -369,7 +373,7 @@
     font-family:'Space Grotesk',sans-serif;color:#fff;font-size:14px;margin-bottom:10px;
     display:flex;align-items:center;gap:8px;
   }
-  .footer-confidentiality p{font-size:13px;color:#9FB0C0;max-width:720px;line-height:1.65;}
+  .footer-confidentiality p{font-size:13px;color:#9FB0C0;max-width:none;line-height:1.65;}
 </style>
 </head>
 <body>
@@ -401,8 +405,8 @@
     <div class="container hero-grid hero-container-wide">
       <div>
         <div class="eyebrow">Disponible pour de nouvelles missions</div>
-        <h1>La cybersécurité de votre PME, <span>expliquée simplement</span> et mise en œuvre sérieusement.</h1>
-        <p class="lead">20 ans d'expérience en informatique et réseaux au service des PME et PMI : protection de vos accès, de votre réseau et de votre parc informatique, sans jargon inutile.</p>
+        <h1>La cybersécurité de votre PME, <span>expliquée simplement</span> et mise en œuvre concrètement.</h1>
+        <p class="lead"><strong>Mon approche :</strong> Vous gérez l'informatique de votre organisation et vous ne savez pas si la sécurité de vos systèmes est réelle et cohérente avec vos besoins ? Les concepts de gouvernance, risques et conformité informatique vous paraissent complexes à appréhender ou vous mobilisent trop de temps ?</p>
         <div class="cta-row">
           <a href="#contact" class="btn btn-primary">Discuter de mon besoin</a>
           <a href="https://calendly.com/nmehat-a3rd/30min" target="_blank" rel="noopener" class="btn btn-outline">Prendre rendez-vous</a>
@@ -427,35 +431,33 @@
       <div class="section-head reveal">
         <div class="eyebrow">Profil</div>
         <h2>Un consultant terrain, pas un vendeur de solutions</h2>
-        <p>Plus de 20 ans passés à installer, dépanner et sécuriser des systèmes réels — avant de conseiller, j'ai fait tourner les machines.</p>
       </div>
       <div class="about-grid">
         <div class="reveal">
-          <div class="badge-row">
-            <div class="badge-card">
+          <div class="badge-row badge-row-compact">
+            <div class="badge-card badge-card-compact">
               <div class="num">20+</div>
               <div class="label">années d'expérience informatique</div>
             </div>
-            <div class="badge-card">
-              <div class="num">3</div>
-              <div class="label">zones réseau maîtrisées : LAN / WAN / DMZ</div>
+            <div class="badge-card badge-card-compact">
+              <div class="num">↳</div>
+              <div class="label">Segmentation réseau</div>
             </div>
           </div>
           <div class="skill-tags">
-            <span class="skill-tag">Windows</span>
-            <span class="skill-tag">Linux</span>
-            <span class="skill-tag">macOS</span>
-            <span class="skill-tag">iOS / Android</span>
-            <span class="skill-tag">Routeurs</span>
-            <span class="skill-tag">Parefeu</span>
-            <span class="skill-tag">Proxy</span>
-            <span class="skill-tag">Segmentation réseau</span>
+            <span class="skill-tag">Systèmes</span>
+            <span class="skill-tag skill-tag-lg">Routeurs</span>
+            <span class="skill-tag skill-tag-lg">Parefeu</span>
+            <span class="skill-tag skill-tag-lg">Proxy</span>
+            <span class="skill-tag skill-tag-lg">Zero Trust</span>
+            <span class="skill-tag skill-tag-lg">Identités IAM/PAM</span>
           </div>
         </div>
         <div class="about-text reveal">
-          <p>Je m'appelle <strong>Nicolas Méhat</strong>, et j'accompagne aujourd'hui les PME et PMI en tant que consultant indépendant sous le nom <strong>NM2C</strong>. Mon parcours s'est construit sur le terrain : gestion de parcs informatiques complets, déploiement et maintien de systèmes d'exploitation multiples — postes de travail comme téléphones mobiles — et administration des équipements réseau qui protègent une entreprise au quotidien.</p>
-          <p>Concrètement, cela veut dire que je sais aussi bien configurer un poste de travail que paramétrer un parefeu, mettre en place un proxy, ou découper un réseau en zones distinctes (<strong>LAN, WAN, DMZ</strong>) pour limiter les risques en cas d'intrusion.</p>
-          <p>Mon rôle aujourd'hui : mettre cette expérience à la portée des PME et PMI, avec des explications claires, des priorités réalistes et des solutions dimensionnées à votre taille — pas à celle d'un grand groupe.</p>
+          <p>Je m'appelle <strong>Nicolas Méhat</strong>, et j'accompagne aujourd'hui les PME et PMI en tant que consultant indépendant. Mon parcours s'est construit sur le terrain : gestion de parcs informatiques complets et complexes avec serveurs et hyperviseurs, déploiement et maintien de systèmes d'exploitation multiples — postes de travail comme terminaux mobiles —, administration des équipements réseau qui protègent une entreprise au quotidien, avec ou sans multisites géographiques, et une expertise de divers logiciels métiers dans des secteurs variés : comptabilité, industrie, artisanat…</p>
+          <p>Concrètement, cela veut dire que je sais aussi bien configurer un poste de travail que paramétrer un parefeu, mettre en place un proxy, ou segmenter un réseau pour limiter les risques de propagation en cas d'intrusion.</p>
+          <p><strong>Un objectif simple :</strong> construire avec vous la posture de cybersécurité de votre TPE, PME et PMI, avec des constats simples, des priorités partagées et des objectifs réalistes. Je vous aide à identifier, comprendre et structurer votre démarche sécurité de façon durable — sans jargon.</p>
+          <p><strong>Votre souhait :</strong> rester concentré sur votre cœur de métier, avec l'accompagnement d'un expert de confiance pour votre sécurité informatique.</p>
         </div>
       </div>
     </div>
@@ -466,8 +468,8 @@
     <div class="container">
       <div class="section-head reveal">
         <div class="eyebrow">Prestations</div>
-        <h2>Trois étapes, avant que l'incident n'arrive</h2>
-        <p>NM2C intervient sur le début du cycle de sécurité — là où une TPE/PME a le plus à gagner : comprendre les menaces, savoir où l'on en est, et corriger ce qui doit l'être.</p>
+        <h2>Trois étapes, pour faire grandir sa maturité cybersécurité</h2>
+        <p>NM2C intervient sur le début du cycle de sécurité — là où une TPE/PME a le plus à gagner : comprendre les menaces, savoir où l'on en est, et corriger ce qui doit l'être pour limiter le risque d'une attaque et ses conséquences.</p>
       </div>
 
       <div class="pillars-grid">
@@ -497,7 +499,7 @@
         <div class="pillar reveal" style="--pillar-color:var(--green);">
           <span class="pillar-num">03 · PROTÉGER</span>
           <h3>Sécuriser ce qui compte</h3>
-          <p>Mettre en œuvre les protections dimensionnées à votre budget et votre activité réelle.</p>
+          <p>Mettre en œuvre et proposer des protections dimensionnées à votre budget et votre activité réelle.</p>
           <ul class="pillar-list">
             <li><span class="dot"></span><span><span class="item-title">Sécurisation des accès réseau</span><span class="item-desc">Durcissement des routeurs, parefeu et proxy.</span></span></li>
             <li><span class="dot"></span><span><span class="item-title">Segmentation LAN / WAN / DMZ</span><span class="item-desc">Cloisonnement du réseau pour limiter la propagation d'un incident.</span></span></li>
@@ -519,7 +521,7 @@
     <div class="container">
       <div class="section-head reveal">
         <div class="eyebrow">Pourquoi NM2C</div>
-        <h2>Pensé pour les PME, pas pour les grands comptes</h2>
+        <h2>Pensé pour les TPE, PME et PMI</h2>
         <p>Les PME et PMI ont rarement besoin d'une DSI complète — elles ont besoin d'un expert qui parle clairement et agit vite.</p>
       </div>
       <div class="why-grid">
